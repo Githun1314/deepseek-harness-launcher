@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleDevelopmentRegion</key>
+    <string>zh_CN</string>
+    <key>CFBundleDisplayName</key>
+    <string>Harness Launcher</string>
+    <key>CFBundleExecutable</key>
+    <string>HarnessLauncher</string>
+    <key>CFBundleIdentifier</key>
+    <string>com.community.harnesslauncher</string>
+    <key>CFBundleIconFile</key>
+    <string>AppIcon</string>
+    <key>CFBundleInfoDictionaryVersion</key>
+    <string>6.0</string>
+    <key>CFBundleName</key>
+    <string>Harness Launcher</string>
+    <key>CFBundlePackageType</key>
+    <string>APPL</string>
+    <key>CFBundleShortVersionString</key>
+    <string>0.1.9</string>
+    <key>CFBundleVersion</key>
+    <string>10</string>
+    <key>LSMinimumSystemVersion</key>
+    <string>13.0</string>
+    <key>NSHighResolutionCapable</key>
+    <true/>
+    <key>NSAppTransportSecurity</key>
+    <dict>
+        <key>NSAllowsLocalNetworking</key>
+        <true/>
+    </dict>
+    <key>NSDocumentsFolderUsageDescription</key>
+    <string>Harness Launcher 需要访问你明确选择的工作文件夹，以便 DeepSeek Harness 读取和处理其中的文件。</string>
+    <key>NSDesktopFolderUsageDescription</key>
+    <string>Harness Launcher 仅在你选择桌面上的工作文件夹时访问该文件夹。</string>
+    <key>NSDownloadsFolderUsageDescription</key>
+    <string>Harness Launcher 仅在你选择下载目录中的工作文件夹时访问该文件夹。</string>
+    <key>NSRemovableVolumesUsageDescription</key>
+    <string>Harness Launcher 仅在你选择外接存储设备上的工作文件夹时访问该位置。</string>
+    <key>NSHumanReadableCopyright</key>
+    <string>Community launcher. DeepSeek Harness is copyright DeepSeek and distributed under the MIT License.</string>
+</dict>
+</plist>

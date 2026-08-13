@@ -1,0 +1,9 @@
+.DS_Store
+.build/
+runtime/app/node_modules/
+*.dmg
+*.zip
+outputs/
+work/
+DerivedData/
+xcuserdata/
